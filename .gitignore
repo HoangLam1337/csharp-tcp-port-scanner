@@ -1,0 +1,23 @@
+# Visual Studio / .NET build artifacts
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Project reports and Microsoft Word temporary files
+*.docx
+~$*.docx
+
+# Published application
+publish/
+
+# Local scan output
+results.txt
+results.csv
+results.json
+scan-results.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
